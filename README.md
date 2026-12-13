@@ -1,6 +1,6 @@
 A mobile-first, one-page portfolio built with semantic HTML, CSS Grid/Flexbox, and JavaScript.
 Live Website
-Add your GitHub Pages URL here after publishing: https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+Add your GitHub Pages URL here after publishing: https://Santhosh M.github.io/YOUR-REPOSITORY/
 Sections
 - Home
 - About Me
@@ -21,7 +21,7 @@ Publish with GitHub Pages
 5. Select main and /(root), then click Save.
 6. Wait for GitHub Pages to publish. Copy the live URL and replace the placeholder at the top of this README.
 Before submitting
-- Replace your-email@example.com in index.html with your email address.
+- Replace your-email 24cs069@acetcbe.edu.in in index.html with your email address.
 - Replace the sample GitHub project links with your actual repository URLs.
 - Test at 360px width and confirm there is no horizontal scrolling.
 - Check all links and buttons.
